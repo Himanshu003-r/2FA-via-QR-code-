@@ -3,3 +3,13 @@
 
 ### Built with Passport.js
    Passport.js helps in serializing and deserializing the users from database 
+   
+### Working
+  * User registers through register route
+  * QR is generated with registered user credentials
+  * User authenticate via QR code
+  * User is verified and logs in
+
+### Thrid party libs
+  Passport.js 
+  Speakeasy
