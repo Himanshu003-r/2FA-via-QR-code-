@@ -12,4 +12,8 @@
 
 ### Thrid party libs
   Passport.js 
+  
   Speakeasy
+
+  qrcode
+
